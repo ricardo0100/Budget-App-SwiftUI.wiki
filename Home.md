@@ -17,7 +17,7 @@ The `Modules` folder contains all MVVM structured modules of the app. Each modul
 
 ## Other stuff
 
-- Custom Views (Independent views that can be used by other modules)
+- Custom Views (Independent views that can be used by the modules)
 - Persistence (Core Data and KeyChain controllers)
 - Utils (Useful extensions and other shared code)
 - Bundle (Assets and other bundled stuff)
